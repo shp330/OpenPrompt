@@ -4,7 +4,7 @@ import importlib
 
 requires = """
 transformers>=4.10.0
-sentencepiece==0.1.96
+sentencepiece===0.2.1
 # scikit-learn>=0.24.2
 tqdm>=4.62.2
 tensorboardX
@@ -32,7 +32,7 @@ def get_requirements():
 with open('README.md', 'r') as f:
     setuptools.setup(
         name = 'openprompt',
-        version = '1.0.1',
+        version = '1.0.2',
         description = "An open source framework for prompt-learning.",
         long_description=open("README.md", "r", encoding="utf-8").read(),
         long_description_content_type="text/markdown",
