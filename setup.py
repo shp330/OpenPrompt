@@ -31,7 +31,7 @@ def get_requirements():
 
 with open('README.md', 'r') as f:
     setuptools.setup(
-        name = 'openprompt',
+        name = 'openprompt-shp',
         version = '1.0.2',
         description = "An open source framework for prompt-learning.",
         long_description=open("README.md", "r", encoding="utf-8").read(),
